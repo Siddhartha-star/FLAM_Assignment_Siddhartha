@@ -1,0 +1,115 @@
+Build a full-stack project for a Real-Time Edge Detection Viewer for an R&D internship assignment. The project must be modular, complete, and ready for submission with proper Git commits, documentation, and deployment.
+
+1. Android App Module (Java/Kotlin + NDK + OpenCV + OpenGL ES 2.0+)
+
+Create an Android app using Java or Kotlin.
+
+Capture live camera frames using TextureView or SurfaceTexture.
+
+Use Camera1 or Camera2 API to set up a repeating stream of frames at real-time speed.
+
+Send each frame to C++ code via JNI for processing.
+
+Implement OpenCV C++ processing to perform:
+
+Canny Edge Detection or Grayscale conversion.
+
+Return the processed frame to the Android layer and render it with OpenGL ES 2.0 as a texture.
+
+Ensure real-time rendering performance of at least 10–15 FPS.
+
+Optional advanced features:
+
+Button to toggle between raw camera feed and edge-detected output.
+
+Display FPS counter and log frame processing time.
+
+Apply OpenGL shaders for visual effects (grayscale, invert, etc.).
+
+Use a modular folder structure:
+
+/app → Java/Kotlin code for UI, camera, and OpenGL setup
+
+/jni → Native C++ code for OpenCV image processing
+
+/gl → OpenGL ES renderer classes
+
+Ensure clean code, comments, and modular functions for maintainability.
+
+2. Web Viewer Module (TypeScript + HTML)
+
+Create a minimal web interface to demonstrate processed frames.
+
+Use TypeScript with modular project structure.
+
+Display a static sample frame (base64 image or captured frame from Android app).
+
+Overlay frame stats: FPS, resolution, and processing time.
+
+Ensure clean DOM updates, maintainable code, and tsc buildable output.
+
+Folder structure: /web → HTML + TypeScript files.
+
+Optional bonus: Implement a mock WebSocket or HTTP endpoint to simulate real-time frame transmission.
+
+3. Project Requirements
+
+Maintain full Git commit history reflecting development process:
+
+Incremental commits for each feature, no single “final commit”.
+
+Include a README.md with:
+
+Features implemented (Android + Web)
+
+Screenshots or GIF of app running
+
+Setup instructions for Android Studio, NDK, OpenCV dependencies
+
+Quick explanation of architecture (JNI, frame flow, OpenGL, TypeScript web viewer)
+
+Ensure code is deployable and buildable:
+
+Android app should compile and run in Android Studio
+
+Web viewer should compile via tsc
+
+Ensure modular, clean, and maintainable code in all modules.
+
+4. Tech Stack
+
+Android SDK (Java/Kotlin)
+
+NDK / JNI (Java ↔ C++)
+
+OpenCV (C++) for frame processing
+
+OpenGL ES 2.0+ for rendering
+
+TypeScript for web viewer
+
+Optional: GLSL shaders, CameraX, OpenCV Camera Bridge (Java side)
+
+5. Evaluation-Centric Features
+
+Native-C++ integration via JNI (25%)
+
+Correct and efficient OpenCV usage (20%)
+
+OpenGL rendering quality and real-time performance (20%)
+
+TypeScript web viewer functionality (20%)
+
+Project structure, documentation, and commit history (15%)
+
+6. Final Instructions
+
+The output should include full folders and files for /app, /jni, /gl, and /web.
+
+Ensure all code is ready for GitHub submission, including README and meaningful commit messages.
+
+Include sample screenshots or GIFs in the README demonstrating functionality.
+
+Avoid placeholders; all modules must be functional and integrated.
+
+Build this project as if it will be submitted as an actual internship assignment, following the exact specifications, modular structure, and evaluation criteria.
